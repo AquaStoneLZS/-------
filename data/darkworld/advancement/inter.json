@@ -7,7 +7,7 @@
         "conditions": 
         {
             "entity": {
-                "type": "interaction"
+                "minecraft:entity_type": "minecraft:interaction"
             }
         }
       }

@@ -5,5 +5,5 @@ execute in darkworld:ice_hole run fill -130 27 -77 -130 29 -77 iron_block
 tag @e[tag=column] remove broken
 function dwc1:plot/d_and_i/boss/remove
 kill @e[team=monster]
-kill @e[tag=iceblock]
+function dwc1:plot/d_and_i/boss/reset/clear
 execute as @a at @s run function darkworld:function/music/daiboss/stop

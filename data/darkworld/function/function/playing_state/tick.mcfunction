@@ -12,3 +12,5 @@ attribute @s sneaking_speed base set 0.75
 execute store result score speed dw_Ba.ringpieceget run attribute @s movement_speed base get 1000
 execute if score speed dw_Ba.ringpieceget matches 80..120 run function darkworld:function/towalk
 function darkworld:function/playing_state/container/main
+#任务箭头
+function darkworld:gameplay/quest_arrow/tick

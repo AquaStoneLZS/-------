@@ -1,0 +1,7 @@
+#By ChiZeSQR
+#清掉血条和残留的攻击
+bossbar remove dwc1:boss
+kill @e[tag=iceblock]
+kill @e[tag=ice_spike]
+scoreboard players set #t dw_C1.boss 0
+scoreboard players set #stun dw_C1.boss 0

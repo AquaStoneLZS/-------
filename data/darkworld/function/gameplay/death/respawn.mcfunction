@@ -10,6 +10,8 @@ scoreboard players set @s dw_Ba.mp_code 1
 execute if score gameplay dw_Ba.stage matches 2 run function dwc1:plot/d_and_i/respawns/zone1
 execute if score gameplay dw_Ba.stage matches 4 run function dwc1:plot/d_and_i/respawns/zone2
 execute if score gameplay dw_Ba.stage matches 6 run function dwc1:plot/d_and_i/respawns/boss
+#单人死亡时Boss已被清掉，复活后重新开战
+execute if score gameplay dw_Ba.stage matches 6 if score PlayerCount dw_Ba.ringpieceget matches 1 run function dwc1:plot/d_and_i/bossstart
 execute if score gameplay dw_Ba.stage matches 7 run function dwc1:plot/d_and_i/respawns/escape
 tag @a remove death
 

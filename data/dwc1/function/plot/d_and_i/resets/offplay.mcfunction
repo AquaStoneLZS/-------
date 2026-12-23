@@ -50,3 +50,4 @@ execute in darkworld:ice_hole run fill -167 7 -84 -167 14 -90 air replace birch_
 execute in darkworld:ice_hole run fill -121 29 -90 -121 31 -90 minecraft:blue_ice
 execute in darkworld:ice_hole run fill -121 8 -90 -121 11 -90 air
 function animated_java:ghost/remove/all
+function dwc1:plot/d_and_i/boss/reset/clear

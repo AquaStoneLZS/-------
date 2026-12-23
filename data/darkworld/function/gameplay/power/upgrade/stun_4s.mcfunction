@@ -1,5 +1,5 @@
 #By ChiZeSQR
 scoreboard players remove @s dw_Ba.power_points 7
 playsound dw:power_unlock player @s ~ ~ ~
-scoreboard players set @s dw_Ba.power1_lvl 4
+scoreboard players set @s dw_Ba.power1_lvl 6
 dialog show @s darkworld:skill/lv2/stun5

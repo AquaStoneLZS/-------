@@ -3,7 +3,7 @@
 playsound dw:escape player @a ~ ~ ~
 tp @a 91.5 0.00 74.5 0 0
 title @a times 0 20 20
-title @a title {"text":"\uf000"}
+title @a title {"translate":"dw.screen.escape","font":"dw:screen","shadow_color":0}
 scoreboard players set gameplay dw_Ba.gtt_state 2
 tag @a remove playing
 execute as @a run function darkworld:function/music/escape/stop

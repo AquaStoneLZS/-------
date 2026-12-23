@@ -91,6 +91,12 @@ scoreboard objectives add dw_Ba.M_timer dummy
 #玩家state对应gameplay的music
 scoreboard objectives add dw_Ba.music_state dummy
 scoreboard objectives add dw_Ba.music dummy
+##Quest Arrow
+scoreboard objectives add dw_Ba.qa_type dummy
+scoreboard objectives add dw_Ba.qa_x dummy
+scoreboard objectives add dw_Ba.qa_y dummy
+scoreboard objectives add dw_Ba.qa_z dummy
+scoreboard objectives add dw_Ba.qa_floor dummy
 ##Leader
 scoreboard objectives add dw_Ba.leader dummy
 ##Trigger

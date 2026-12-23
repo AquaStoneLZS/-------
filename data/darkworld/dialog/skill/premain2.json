@@ -7,7 +7,7 @@
             "width": 21,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             },
             "tooltip": [{"text":"原始恐惧","color":"red","bold":false,"italic":false}]
         },
@@ -27,7 +27,7 @@
             "tooltip": [{"text": ""}],
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -35,7 +35,7 @@
             "width": 70,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -43,7 +43,7 @@
             "width": 21,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -62,7 +62,7 @@
             "tooltip": [{"text": ""}],
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -70,7 +70,7 @@
             "width": 70,
             "action": {
                 "type": "run_command",
-                "command": "/say hi"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -78,7 +78,7 @@
             "width": 21,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -97,7 +97,7 @@
             "tooltip": [{"text": ""}],
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -105,7 +105,7 @@
             "width": 70,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -113,7 +113,7 @@
             "width": 21,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -132,7 +132,7 @@
             "tooltip": [{"text": ""}],
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -140,7 +140,7 @@
             "width": 70,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -148,7 +148,7 @@
             "width": 21,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -167,7 +167,7 @@
             "tooltip": [{"text": ""}],
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -175,7 +175,7 @@
             "width": 70,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -183,7 +183,7 @@
             "width": 21,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -202,7 +202,7 @@
             "tooltip": [{"text": ""}],
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         },
         {
@@ -210,7 +210,7 @@
             "width": 70,
             "action": {
                 "type": "run_command",
-                "command": "say 1"
+                "command": "trigger dw_Ba.powertri set 0"
             }
         }
     ],
