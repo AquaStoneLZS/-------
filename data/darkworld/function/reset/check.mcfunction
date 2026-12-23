@@ -1,0 +1,24 @@
+#By ChiZeSQR
+#还原后核对关键的方块和实体，不对的用reset/fail报出来
+execute in minecraft:overworld unless block 25 0 0 air run function darkworld:reset/fail {what:"主世界：通关记录没有清空"}
+execute in minecraft:overworld unless block -36 0 -21 air run function darkworld:reset/fail {what:"主世界：走廊的碎石没有清掉"}
+execute if entity @e[tag=bbrp,tag=!locked] run function darkworld:reset/fail {what:"主世界：舞厅传送门没有上锁"}
+execute unless entity @e[tag=bbrp1,tag=locked] run function darkworld:reset/fail {what:"主世界：找不到第一章传送门"}
+execute unless entity @e[tag=bbrp2,tag=locked] run function darkworld:reset/fail {what:"主世界：找不到第二章传送门"}
+execute unless entity @e[tag=bbr_al] run function darkworld:reset/fail {what:"主世界：找不到舞厅祭坛"}
+execute unless entity @e[tag=zl2mons] run function darkworld:reset/fail {what:"主世界：找不到第二章门口的怪物"}
+execute in darkworld:new_player unless block -10 3 -129 chiseled_stone_bricks run function darkworld:reset/fail {what:"教程：重型门没有关好"}
+execute unless entity @e[tag=heavy_door] run function darkworld:reset/fail {what:"教程：重型门不能点击"}
+execute in darkworld:new_player unless block -29 3 -129 barrier run function darkworld:reset/fail {what:"教程：开头的屏障没有放回"}
+execute in dwc1:desert unless block -3 1 -181 purple_stained_glass_pane run function darkworld:reset/fail {what:"沙漠：出口的紫玻璃没有放回"}
+execute in dwc1:desert unless block -4 0 -67 air run function darkworld:reset/fail {what:"沙漠：入口的栅栏没有清掉"}
+execute in dwc1:desert unless block 4 0 -64 air run function darkworld:reset/fail {what:"沙漠：沙门没有清掉"}
+execute in darkworld:ice_hole unless block -121 28 -100 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
+execute in darkworld:ice_hole unless block -114 28 -83 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
+execute in darkworld:ice_hole unless block -130 28 -77 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
+execute if entity @e[tag=column,tag=broken] run function darkworld:reset/fail {what:"冰窟：柱子还是已碎状态"}
+execute in darkworld:ice_hole unless block -121 30 -90 blue_ice run function darkworld:reset/fail {what:"冰窟：Boss头顶的蓝冰没有放回"}
+execute in darkworld:ice_hole if block -167 9 -87 birch_fence run function darkworld:reset/fail {what:"冰窟：栅栏没有清掉"}
+execute if entity @e[tag=soul_shard] run function darkworld:reset/fail {what:"还有没清掉的碎片"}
+execute if entity @e[tag=ghost] run function darkworld:reset/fail {what:"还有没清掉的鬼"}
+execute if entity @e[tag=boss_ghost] run function darkworld:reset/fail {what:"还有没清掉的Boss"}

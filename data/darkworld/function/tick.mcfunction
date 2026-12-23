@@ -1,4 +1,8 @@
 #By C1hiZeSQR
+#重置期间只等区块加载，见darkworld:reset
+execute if score #state dw_Ba.reset matches 1.. run return run function darkworld:reset/wait
+#重置时不在线的玩家，进服后补做
+execute if score #id dw_Ba.reset matches 1.. as @a unless score @s dw_Ba.reset = #id dw_Ba.reset run function darkworld:reset/player
 #Other Ticks
 function darkworld:function/tick
 function darkworld:gameplay/tick

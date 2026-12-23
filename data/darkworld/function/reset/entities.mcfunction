@@ -1,0 +1,26 @@
+#By ChiZeSQR
+#清掉游戏中临时生成的实体。只对已加载的区块有效，所以开始和还原时各执行一次
+kill @e[tag=soul_shard]
+kill @e[tag=bonus_shard]
+#这三种的生成点marker用的是同名标签，只能清item_display
+kill @e[type=item_display,tag=prot]
+kill @e[type=item_display,tag=yball]
+kill @e[type=item_display,tag=gray]
+#秘密、丢出的物品
+kill @e[type=item]
+#鬼和它们的目标点
+kill @e[team=monster]
+kill @e[tag=ghost]
+kill @e[tag=goal1]
+kill @e[tag=goal2]
+kill @e[tag=goal3]
+kill @e[tag=instant_summon]
+#冰块、冰刺、砸下来的蓝冰
+kill @e[tag=iceball]
+kill @e[tag=iceblock]
+kill @e[tag=ice_spike]
+kill @e[tag=presummon]
+kill @e[type=falling_block]
+#Boss、开场文字
+function animated_java:ghost/remove/all
+function textanimation:killall

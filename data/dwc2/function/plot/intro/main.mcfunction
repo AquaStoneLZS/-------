@@ -1,5 +1,7 @@
 #By ChiZeSQR
 scoreboard players operation gameplay dw_C2.intro = gameplay dw_C2.intro
+#第一章走廊里的石头堆。刚传送过来时区块还没加载，要等加载好再复制，放好后不再重复
+execute if score gameplay dw_C2.intro matches 0..160 if loaded -28 0 -42 if loaded -37 0 -22 unless block -36 0 -21 diorite run clone -28 0 -42 -26 2 -40 -37 0 -22
 execute if score gameplay dw_C2.intro matches 0..159 run scoreboard players add gameplay dw_C2.intro 1
 execute if score gameplay dw_C2.intro matches 161..486 run scoreboard players add gameplay dw_C2.intro 1
 execute if score gameplay dw_C2.intro matches 488..520 run scoreboard players add gameplay dw_C2.intro 1
