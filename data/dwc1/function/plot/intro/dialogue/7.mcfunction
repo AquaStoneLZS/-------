@@ -1,4 +1,5 @@
 #By ChiZeSQR
+scoreboard players set #dialogue dw_C1.status 7
 scoreboard players reset @a dw_C1.bbrdia
 scoreboard players enable @a[scores={dw_Ba.leader=1}] dw_C1.bbrdia
 tellraw @a [{text:"\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"}]

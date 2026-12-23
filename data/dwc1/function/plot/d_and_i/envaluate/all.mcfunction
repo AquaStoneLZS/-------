@@ -10,6 +10,6 @@ execute if score evaluate dw_Ba.tutorial matches 20 if score gameplay dw_Ba.diff
 execute if score evaluate dw_Ba.tutorial matches 20 if score gameplay dw_Ba.diffculty matches 2 run tellraw @a [{"text": "难度："},{"text": "普通","color": "yellow"}]
 execute if score evaluate dw_Ba.tutorial matches 20 if score gameplay dw_Ba.diffculty matches 3 run tellraw @a [{"text": "难度："},{"text": "困难","color": "red"}]
 execute if score evaluate dw_Ba.tutorial matches 20 in minecraft:overworld run setblock 24 0 0 netherite_block
-execute if score evaluate dw_Ba.tutorial matches 15..19 in minecraft:overworld unless block 24 0 0 netherite_block run setblock 24 0 0 netherite_block
+execute if score evaluate dw_Ba.tutorial matches 15..19 in minecraft:overworld unless block 24 0 0 netherite_block run setblock 24 0 0 diamond_block
 execute if score evaluate dw_Ba.tutorial matches 10..14 in minecraft:overworld unless block 24 0 0 netherite_block unless block 24 0 0 diamond_block run setblock 24 0 0 gold_block
 execute if score evaluate dw_Ba.tutorial matches ..9 in minecraft:overworld unless block 24 0 0 netherite_block unless block 24 0 0 diamond_block unless block 24 0 0 gold_block run setblock 24 0 0 iron_block
