@@ -40,6 +40,8 @@ execute in dwc1:desert positioned 4.5 0.00 -63.5 run function darkworld:gameplay
 execute in dwc1:desert run fill -3 0 -67 -6 2 -67 air
 execute in dwc1:desert positioned -2.5 0.5 -180.5 rotated 0.0 0.0 run fill ^-1 ^ ^ ^1 ^2 ^ minecraft:purple_stained_glass_pane
 execute in dwc1:desert run fill -4 1 -183 -2 1 -183 air
+#第二个秘密所在里间的栅栏门，玩家打开过要关回去
+execute in dwc1:desert run setblock -17 0 -86 spruce_fence_gate[facing=north]
 #冰窟区重置
 execute in darkworld:ice_hole run function darkworld:gameplay/secret/level_reset
 execute in darkworld:ice_hole run function darkworld:gameplay/shards/soul_shard/level_reset
