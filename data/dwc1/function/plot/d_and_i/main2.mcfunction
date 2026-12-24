@@ -18,7 +18,7 @@ execute if score gameplay dw_C1.d_and_i matches 750 if score gameplay dw_Ba.SS_c
 execute if score gameplay dw_C1.d_and_i matches 752 run function dwc1:plot/d_and_i/end2
 execute if score gameplay dw_C1.d_and_i matches 760 as @a at @s run playsound dw:dai11 voice @s ~ ~ ~ 100
 execute if score gameplay dw_C1.d_and_i matches 760..819 run title @a actionbar [{"text": "就是现在,最重要的时刻,你可千万别搞砸了"}]
-execute if score gameplay dw_C1.d_and_i matches 820 if entity @a[x=-3,y=14,z=-128,dx=6,dy=5,dz=5] run scoreboard players add gameplay dw_C1.d_and_i 1
+execute if score gameplay dw_C1.d_and_i matches 820 if entity @a[x=-2.0,y=14.0,z=-71.0,dx=5.0,dy=5.0,dz=5.0] run scoreboard players add gameplay dw_C1.d_and_i 1
 execute if score gameplay dw_C1.d_and_i matches 821 as @a at @s run function dwc1:plot/d_and_i/down
 execute if score gameplay dw_C1.d_and_i matches 854 run function dwc1:plot/d_and_i/go_boss
 execute if score gameplay dw_C1.d_and_i matches 855 if entity @a[x=-150,dx=-20] run scoreboard players add gameplay dw_C1.d_and_i 1
