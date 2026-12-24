@@ -97,6 +97,11 @@ scoreboard objectives add dw_Ba.qa_x dummy
 scoreboard objectives add dw_Ba.qa_y dummy
 scoreboard objectives add dw_Ba.qa_z dummy
 scoreboard objectives add dw_Ba.qa_floor dummy
+##Save
+#存档里的成绩，见dwc1:plot/d_and_i/savegame
+scoreboard objectives add dw_Ba.save dummy
+##Portal
+scoreboard objectives add dw_Ba.portal dummy
 ##Leader
 scoreboard objectives add dw_Ba.leader dummy
 ##Trigger

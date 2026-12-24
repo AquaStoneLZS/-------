@@ -14,6 +14,7 @@ execute as @a at @s run function darkworld:gameplay/power/tick
 function darkworld:gameplay/doors/00_heavy_door/data
 function darkworld:gameplay/doors/01_sand_door/data
 function darkworld:gameplay/doors/02_stone_door/data
+function darkworld:gameplay/portal_ring/tick
 #
 #execute as @e[type=cow] at @s run function darkworld:gameplay/shards/soul_shard/quick_loop
 #execute as @e[type=pig] at @s run function darkworld:gameplay/shards/soul_shard/delete_debug

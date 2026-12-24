@@ -1,6 +1,6 @@
 #By ChiZeSQR
 tp @s -3.5 0.0 -73.5 180.0 0.0
-execute if score gameplay dw_Ba.sbonus_count matches 0 run scoreboard players set gameplay dw_Ba.bonus_time 600
+execute unless score gameplay dw_Ba.sbonus_count matches 1.. run scoreboard players set gameplay dw_Ba.bonus_time 600
 scoreboard players set gameplay dw_Ba.prot_time 600
 scoreboard players set gameplay dw_Ba.yball_time 600
 function darkworld:function/music/desert/replay

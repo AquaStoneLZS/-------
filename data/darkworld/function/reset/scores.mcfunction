@@ -59,6 +59,8 @@ scoreboard players reset * dw_Ba.qa_y
 scoreboard players reset * dw_Ba.qa_z
 scoreboard players reset * dw_Ba.qa_floor
 scoreboard players reset * dw_Ba.tri
+scoreboard players reset * dw_Ba.portal
+scoreboard players reset * dw_Ba.save
 scoreboard players reset * dw_C1.trg1
 scoreboard players reset * dw_C1.bbrdia
 scoreboard players reset * dw_C1.status

@@ -1,10 +1,15 @@
 #By ChiZeSQR
 #还原后核对关键的方块和实体，不对的用reset/fail报出来
+execute in minecraft:overworld unless block 16 0 0 air run function darkworld:reset/fail {what:"主世界：关卡存档没有清空"}
 execute in minecraft:overworld unless block 25 0 0 air run function darkworld:reset/fail {what:"主世界：通关记录没有清空"}
 execute in minecraft:overworld unless block -36 0 -21 air run function darkworld:reset/fail {what:"主世界：走廊的碎石没有清掉"}
 execute if entity @e[tag=bbrp,tag=!locked] run function darkworld:reset/fail {what:"主世界：舞厅传送门没有上锁"}
 execute unless entity @e[tag=bbrp1,tag=locked] run function darkworld:reset/fail {what:"主世界：找不到第一章传送门"}
 execute unless entity @e[tag=bbrp2,tag=locked] run function darkworld:reset/fail {what:"主世界：找不到第二章传送门"}
+execute unless entity @e[type=armor_stand,tag=tutorial] run function darkworld:reset/fail {what:"教程：找不到传送门"}
+execute unless entity @e[type=armor_stand,tag=d_n_i] run function darkworld:reset/fail {what:"沙漠：找不到出口传送门"}
+execute if entity @e[type=armor_stand,tag=portal_open,tag=!zlp1,tag=!zlp2] run function darkworld:reset/fail {what:"还有传送门显示为开启状态"}
+execute as @e[type=armor_stand,tag=portal_stand] at @s unless entity @e[type=item_display,tag=portal_ring,distance=...5] run function darkworld:reset/fail {what:"有传送门缺少旋转的外环"}
 execute unless entity @e[tag=bbr_al] run function darkworld:reset/fail {what:"主世界：找不到舞厅祭坛"}
 execute unless entity @e[tag=zl2mons] run function darkworld:reset/fail {what:"主世界：找不到第二章门口的怪物"}
 execute in darkworld:new_player unless block -10 3 -129 chiseled_stone_bricks run function darkworld:reset/fail {what:"教程：重型门没有关好"}
@@ -17,6 +22,10 @@ execute in dwc1:desert unless block -17 0 -86 spruce_fence_gate[open=false] run 
 #每局固定刷150片，点位少于150个就收集不完
 execute in dwc1:desert store result score #marks dw_Ba.reset if entity @e[type=marker,tag=soul_shard_marker_01_1,distance=0..]
 execute unless score #marks dw_Ba.reset matches 150.. run function darkworld:reset/fail {what:"沙漠：碎片点少于150个，请执行 /function darkworld:debug/place_desert"}
+#冰窟只数落点是空的碎片点，地图改了却没重放点位时也能查出来
+scoreboard players set #marks dw_Ba.reset 0
+execute in darkworld:ice_hole as @e[type=marker,tag=soul_shard_marker_01_2,distance=0..] at @s if block ~ ~-161 ~ #darkworld:air run scoreboard players add #marks dw_Ba.reset 1
+execute unless score #marks dw_Ba.reset matches 150.. run function darkworld:reset/fail {what:"冰窟：能用的碎片点少于150个，请执行 /function darkworld:debug/place_ice_hole"}
 execute in darkworld:ice_hole unless block -121 28 -100 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
 execute in darkworld:ice_hole unless block -114 28 -83 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
 execute in darkworld:ice_hole unless block -130 28 -77 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}

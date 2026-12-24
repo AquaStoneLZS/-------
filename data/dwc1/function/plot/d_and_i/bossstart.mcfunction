@@ -9,3 +9,4 @@ function dwc1:plot/d_and_i/boss/bar
 scoreboard players set gameplay dw_Ba.stage 6
 function darkworld:function/music/daiboss/start
 tellraw @a [{text:"[提示]",color:"red"},{text:"利用Boss激活每根柱子"}]
+function dwc1:plot/d_and_i/savegame

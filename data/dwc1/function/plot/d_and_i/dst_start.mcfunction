@@ -14,3 +14,4 @@ scoreboard players set @a dw_Ba.mp_state 3001
 scoreboard players set gameplay dw_Ba.life 3
 scoreboard players set @a dw_Ba.alive_state 2
 scoreboard players set gameplay dw_C1.d_and_i 402
+function dwc1:plot/d_and_i/savegame
