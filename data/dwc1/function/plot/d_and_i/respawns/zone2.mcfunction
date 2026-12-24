@@ -1,5 +1,5 @@
 #By ChiZeSQR
-tp @s 0.00 14.00 -127.5 180 0
+tp @s 0.50 14.00 -71.5 180 0
 execute unless score gameplay dw_Ba.sbonus_count matches 1.. run scoreboard players set gameplay dw_Ba.bonus_time 600
 scoreboard players set gameplay dw_Ba.prot_time 600
 scoreboard players set gameplay dw_Ba.yball_time 600

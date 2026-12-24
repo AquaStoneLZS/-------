@@ -14,4 +14,4 @@ scoreboard players set gameplay dw_Ba.stage 4
 scoreboard players set @a dw_Ba.mp_state 3001
 scoreboard players set gameplay dw_Ba.life 3
 scoreboard players set @a dw_Ba.alive_state 2
-tp @a 0.00 14.00 -127.5 180 0
+tp @a 0.50 14.00 -71.5 180 0

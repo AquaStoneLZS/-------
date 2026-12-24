@@ -1,0 +1,16 @@
+{
+  "values": [
+    "minecraft:air",
+    "minecraft:cave_air",
+    "minecraft:light",
+    "minecraft:amethyst_cluster",
+    "minecraft:iron_chain",
+    "minecraft:iron_bars",
+    "minecraft:lantern",
+    "minecraft:soul_lantern",
+    "minecraft:redstone_torch",
+    "minecraft:redstone_wall_torch",
+    "minecraft:end_rod",
+    "#minecraft:candles"
+  ]
+}

@@ -1,5 +1,7 @@
 #By ChiZeSQ1R
 #默认 0.375
+#新刷的鬼重新选目标，不接着上一只追
+kill @e[tag=goal1]
 summon vindicator ~ ~ ~ {Tags:["ghost_ich","ghost","ghost_ich1"],Silent:1b,PersistenceRequired:1b}
 team join monster @e[tag=ghost_ich]
 item replace entity @e[tag=ghost_ich1,sort=nearest,limit=1] weapon.mainhand with air

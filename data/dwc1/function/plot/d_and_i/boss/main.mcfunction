@@ -13,18 +13,19 @@ execute if score #broken dw_C1.boss matches 2.. run scoreboard players operation
 scoreboard players operation #aim dw_C1.boss = #cycle dw_C1.boss
 scoreboard players operation #aim dw_C1.boss -= #t dw_C1.boss
 scoreboard players remove #aim dw_C1.boss 30
-#面向玩家，激光快发射时锁定方向
-execute if score #aim dw_C1.boss matches ..-1 facing entity @p[gamemode=!spectator] feet run tp @s ~ ~ ~ ~ ~
-execute if score #aim dw_C1.boss > #lock dw_C1.boss facing entity @p[gamemode=!spectator] feet run tp @s ~ ~ ~ ~ ~
+#一直面向玩家
+execute facing entity @p[gamemode=!spectator,distance=..100] feet run tp @s ~ ~ ~ ~ ~
 #冰块、冰鬼、冰刺
 execute if score #broken dw_C1.boss matches 0 run function dwc1:plot/d_and_i/boss/phase1
 execute if score #broken dw_C1.boss matches 1 run function dwc1:plot/d_and_i/boss/phase2
 execute if score #broken dw_C1.boss matches 2.. run function dwc1:plot/d_and_i/boss/phase3
-#激光
+#激光必中，只有没碎的柱子能挡。瞄准线和激光走同一条路线，线停在柱子上就是安全的
+scoreboard players set #step dw_C1.boss 0
 execute if score #aim dw_C1.boss matches 60 run function animated_java:ghost/animations/skill2/play
 execute if score #aim dw_C1.boss matches 60 if score #broken dw_C1.boss matches 0 run tellraw @a [{"text": "提示 : "},{"text": "快躲到柱子后面！","color": "red"}]
+execute if score #aim dw_C1.boss matches 60 if score #broken dw_C1.boss matches 1.. run tellraw @a [{"text": "提示 : "},{"text": "碎掉的柱子挡不住激光，换一根躲！","color": "red"}]
 execute if score #aim dw_C1.boss matches 40 run playsound dw:laser_c player @a ^ ^ ^ 3 2 1
-execute if score #aim dw_C1.boss matches 1..40 positioned ~ ~1.5 ~ run function dwc1:plot/d_and_i/boss/laser_line
+execute if score #aim dw_C1.boss matches 1..40 positioned ~ ~1.5 ~ facing entity @p[gamemode=!spectator,distance=..100] eyes run function dwc1:plot/d_and_i/boss/laser_line
 execute if score #aim dw_C1.boss matches 0 run playsound dw:laser_f player @a ^ ^ ^ 3 1 1
-execute if score #aim dw_C1.boss matches 0 positioned ~ ~1.5 ~ run function dwc1:plot/d_and_i/boss/laser_shoot
+execute if score #aim dw_C1.boss matches 0 positioned ~ ~1.5 ~ facing entity @p[gamemode=!spectator,distance=..100] eyes run function dwc1:plot/d_and_i/boss/laser_shoot
 execute if score #t dw_C1.boss >= #cycle dw_C1.boss run scoreboard players set #t dw_C1.boss 0

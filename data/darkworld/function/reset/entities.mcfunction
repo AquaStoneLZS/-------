@@ -19,6 +19,7 @@ kill @e[tag=instant_summon]
 kill @e[tag=iceball]
 kill @e[tag=iceblock]
 kill @e[tag=ice_spike]
+kill @e[tag=ice_spike_ring]
 kill @e[tag=presummon]
 kill @e[type=falling_block]
 #Boss、开场文字
