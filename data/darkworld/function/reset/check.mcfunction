@@ -18,6 +18,8 @@ execute in darkworld:new_player unless block -29 3 -129 barrier run function dar
 execute in dwc1:desert unless block -3 1 -181 purple_stained_glass_pane run function darkworld:reset/fail {what:"沙漠：出口的紫玻璃没有放回"}
 execute in dwc1:desert unless block -4 0 -67 air run function darkworld:reset/fail {what:"沙漠：入口的栅栏没有清掉"}
 execute in dwc1:desert unless block 4 0 -64 air run function darkworld:reset/fail {what:"沙漠：沙门没有清掉"}
+execute store result score #marks dw_Ba.reset if entity @e[type=interaction,tag=cover]
+execute unless score #marks dw_Ba.reset matches 488 run function darkworld:reset/fail {what:"沙漠和舞厅：挡住门和展示架的交互实体数量不对"}
 execute in dwc1:desert unless block -17 0 -86 spruce_fence_gate[open=false] run function darkworld:reset/fail {what:"沙漠：店铺里间的栅栏门没有关上"}
 #每局固定刷150片，点位少于150个就收集不完
 execute in dwc1:desert store result score #marks dw_Ba.reset if entity @e[type=marker,tag=soul_shard_marker_01_1,distance=0..]

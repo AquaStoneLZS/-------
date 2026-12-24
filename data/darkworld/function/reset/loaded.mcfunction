@@ -13,8 +13,9 @@ data modify storage dw:reset what set value "沙漠没有加载完"
 scoreboard players set #w dw_Ba.reset 8
 scoreboard players set #h dw_Ba.reset 8
 execute in dwc1:desert positioned -64 0 -192 unless function darkworld:reset/area_z run return fail
-execute in dwc1:desert unless loaded 0 0 0 run return fail
-execute in dwc1:desert unless loaded 80 0 64 run return fail
+scoreboard players set #w dw_Ba.reset 8
+scoreboard players set #h dw_Ba.reset 10
+execute in dwc1:desert positioned -32 0 -64 unless function darkworld:reset/area_z run return fail
 data modify storage dw:reset what set value "冰窟没有加载完"
 scoreboard players set #w dw_Ba.reset 8
 scoreboard players set #h dw_Ba.reset 8

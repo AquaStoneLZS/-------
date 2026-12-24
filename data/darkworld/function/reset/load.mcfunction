@@ -5,12 +5,11 @@ execute in minecraft:overworld run forceload add -48 -48 47 15
 execute in minecraft:overworld run forceload add 0 -80
 #教程
 execute in darkworld:new_player run forceload add -64 -144 63 -113
-#沙漠菜单
-execute in dwc1:desert run forceload add 0 0
+#沙漠城外，从大门外到传送门，包括沙门和死亡菜单。逃脱时鬼和目标点会留在这里
+execute in dwc1:desert run forceload add -32 -64 95 95
 #Boss场地
 execute in darkworld:ice_hole run forceload add -176 -128 -81 -49
 #沙漠和冰窟的迷宫一直是强加载的，这里只是确认一遍，结束时不取消
 execute in dwc1:desert run forceload add -64 -192 63 -65
-execute in dwc1:desert run forceload add 80 64
 execute in darkworld:ice_hole run forceload add -64 -192 63 -65
 execute in darkworld:ice_hole run forceload add 0 0
