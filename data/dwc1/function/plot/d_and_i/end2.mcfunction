@@ -2,6 +2,7 @@
 # warn-off-file target-selector-no-type
 #By ChiZeSQR
 kill @e[team=monster]
+kill @e[tag=goal]
 effect clear @a
 execute in darkworld:ice_hole run function darkworld:gameplay/shards/bonus_shard/death_reset
 scoreboard players set @a dw_Ba.alive_state 2

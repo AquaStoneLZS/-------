@@ -17,6 +17,8 @@ tag @a remove prey
 $damage @s 0.1 generic by @e[tag=goal$(id),limit=1,sort=nearest]
 effect give @s instant_health infinite 0 true
 $execute if entity @e[tag=goal$(id),distance=..1] run tp @e[tag=goal$(id),distance=..3] @e[limit=1,sort=random,tag=goal_spot,distance=25..50]
-#隐形的盔甲架不能当目标，鬼会站着不动，所以不用Invisible，缩到几乎看不见。Boss场地附近没有goal_spot，放在玩家的位置
-$execute unless entity @e[tag=goal$(id)] at @e[limit=1,sort=random,tag=goal_spot,distance=25..50] run summon armor_stand ~ ~ ~ {Tags:["goal","goal$(id)"],Small:1b,NoBasePlate:1b,NoGravity:1b,attributes:[{id:"minecraft:scale",base:0.0625d}]}
-$execute unless entity @e[tag=goal$(id)] at @p[gamemode=!spectator] run summon armor_stand ~ ~ ~ {Tags:["goal","goal$(id)"],Small:1b,NoBasePlate:1b,NoGravity:1b,attributes:[{id:"minecraft:scale",base:0.0625d}]}
+#Boss场地附近没有goal_spot，走到最后看见的地方还没找到人，就去玩家这一刻的位置
+$execute if score gameplay dw_Ba.stage matches 6 if entity @e[tag=goal$(id),distance=..1] at @p[gamemode=!spectator,tag=!death] run tp @e[tag=goal$(id)] ~ ~.4 ~
+#隐形的盔甲架不能当目标，鬼会站着不动，所以不用Invisible，靠资源包里透明的armorstand.png让玩家看不见。不能缩小，太矮的话鬼会低头看它。Boss场地附近没有goal_spot，放在玩家的位置
+$execute unless entity @e[tag=goal$(id)] at @e[limit=1,sort=random,tag=goal_spot,distance=25..50] run summon armor_stand ~ ~ ~ {Tags:["goal","goal$(id)"],Small:1b,NoBasePlate:1b,NoGravity:1b}
+$execute unless entity @e[tag=goal$(id)] at @p[gamemode=!spectator] run summon armor_stand ~ ~ ~ {Tags:["goal","goal$(id)"],Small:1b,NoBasePlate:1b,NoGravity:1b}

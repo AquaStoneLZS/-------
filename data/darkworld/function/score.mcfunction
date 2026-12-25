@@ -94,11 +94,16 @@ scoreboard objectives add dw_Ba.ssecret_count dummy
 scoreboard objectives add dw_Ba.diffculty dummy
 ##Monster
 scoreboard objectives add dw_Ba.M_timer dummy
+#冰窟鬼扔冰块前记下的目标位置，见ghost_ich/throw_mark
+scoreboard objectives add dw_Ba.ice_x dummy
+scoreboard objectives add dw_Ba.ice_z dummy
 ##Music
 #gameplay 1:沙漠开场加Zone1 2:冰窟阶段 3:冰窟追击
 #玩家state对应gameplay的music
 scoreboard objectives add dw_Ba.music_state dummy
 scoreboard objectives add dw_Ba.music dummy
+#退出游戏时加1，重进后用来重播音乐
+scoreboard objectives add dw_Ba.leave minecraft.custom:minecraft.leave_game
 ##Quest Arrow
 scoreboard objectives add dw_Ba.qa_type dummy
 scoreboard objectives add dw_Ba.qa_x dummy
@@ -114,6 +119,8 @@ scoreboard objectives add dw_Ba.portal dummy
 scoreboard objectives add dw_Ba.leader dummy
 ##Trigger
 scoreboard objectives add dw_Ba.tri trigger
+#背包选项物品的确认界面，见function/menu
+scoreboard objectives add dw_Ba.menu trigger
 scoreboard players add #temp dw_Ba.gtt 1
 team add main
 team add monster

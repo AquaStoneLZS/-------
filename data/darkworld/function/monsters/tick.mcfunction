@@ -1,6 +1,7 @@
 #By ChiZeS1QRR
 execute as @e[team=monster] at @s run function darkworld:monsters/stun
 ##幽灵区
+execute if score #owed dw_Ba.set matches 1.. run function darkworld:monsters/owed
 #field为在场人数，chase为这一刻有几只鬼在追他，用来让鬼分散
 execute store result score #field dw_Ba.set if entity @a[tag=playing,tag=!out,gamemode=!spectator]
 scoreboard players set @a dw_Ba.chase 0

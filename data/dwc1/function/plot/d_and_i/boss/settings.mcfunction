@@ -1,10 +1,10 @@
 #By ChiZeSQR
 #Boss战数值，每次开战时读取。时间单位为刻，20刻=1秒
 
-#三个阶段的一轮时长，太短会让扔冰块的动画重叠，下限分别是350 250 250
+#三个阶段的一轮时长，太短会让扔冰块的动画重叠，下限分别是350 250 272
 scoreboard players set #cycle1 dw_C1.boss 400
 scoreboard players set #cycle2 dw_C1.boss 320
-scoreboard players set #cycle3 dw_C1.boss 260
+scoreboard players set #cycle3 dw_C1.boss 280
 #打碎柱子后Boss停止攻击多久
 scoreboard players set #stun_time dw_C1.boss 60
 #冰刺从出现到炸开的时间
@@ -23,7 +23,7 @@ data modify storage dwc1:boss spike set value {radius:2,time:2,ring:1.4667f,widt
 #简单
 execute if score gameplay dw_Ba.diffculty matches 1 run scoreboard players set #cycle1 dw_C1.boss 500
 execute if score gameplay dw_Ba.diffculty matches 1 run scoreboard players set #cycle2 dw_C1.boss 400
-execute if score gameplay dw_Ba.diffculty matches 1 run scoreboard players set #cycle3 dw_C1.boss 325
+execute if score gameplay dw_Ba.diffculty matches 1 run scoreboard players set #cycle3 dw_C1.boss 345
 execute if score gameplay dw_Ba.diffculty matches 1 run scoreboard players set #ghost3 dw_C1.boss 0
 #困难
 execute if score gameplay dw_Ba.diffculty matches 3 run scoreboard players set #cycle1 dw_C1.boss 360

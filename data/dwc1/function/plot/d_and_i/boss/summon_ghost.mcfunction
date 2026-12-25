@@ -1,9 +1,8 @@
 #By ChiZeSQR
-#第二阶段召唤#bghost只，编号从1开始，数量见plot/d_and_i/settings。第三阶段留着它们，再加一只4号
+#把缺的冰鬼召唤出来，编号从1开始共#bghost只，数量见plot/d_and_i/settings。鬼碰到玩家后会消失，第三阶段开头也要补满
+#第三阶段普通和困难再加一只4号，由#ghost3决定
 execute if score #broken dw_C1.boss matches ..1 run kill @e[team=monster]
-execute if score #broken dw_C1.boss matches ..1 run function darkworld:monsters/ghost_ich/summon {id:1}
-execute if score #broken dw_C1.boss matches ..1 run function darkworld:monsters/ghost_ich/summon {id:2}
-execute if score #broken dw_C1.boss matches ..1 if score #bghost dw_Ba.set matches 3.. run function darkworld:monsters/ghost_ich/summon {id:3}
-execute if score #broken dw_C1.boss matches 2.. run kill @e[tag=ghost_ich4]
-execute if score #broken dw_C1.boss matches 2.. run function darkworld:monsters/ghost_ich/summon {id:4}
-particle end_rod ~ ~1 ~ 0 0 0 .15 300 force
+function dwc1:plot/d_and_i/boss/summon_one {id:1}
+function dwc1:plot/d_and_i/boss/summon_one {id:2}
+execute if score #bghost dw_Ba.set matches 3.. run function dwc1:plot/d_and_i/boss/summon_one {id:3}
+execute if score #broken dw_C1.boss matches 2.. if score #ghost3 dw_C1.boss matches 1 run function dwc1:plot/d_and_i/boss/summon_one {id:4}

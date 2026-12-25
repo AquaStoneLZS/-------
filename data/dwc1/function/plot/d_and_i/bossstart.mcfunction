@@ -5,6 +5,8 @@ function dwc1:plot/d_and_i/boss/reset/offplay
 execute positioned -120.5 8.00 -89.5 rotated 0 0 run function dwc1:plot/d_and_i/boss/summon
 function dwc1:plot/d_and_i/boss/settings
 scoreboard players set #broken dw_C1.boss 0
+#Boss倒下的同一刻全队失败，重来时进度已经过了900，要退回来，否则打完也不算过关
+execute if score gameplay dw_C1.d_and_i matches 901..910 run scoreboard players set gameplay dw_C1.d_and_i 900
 function dwc1:plot/d_and_i/boss/bar
 scoreboard players set gameplay dw_Ba.stage 6
 function darkworld:function/music/daiboss/start

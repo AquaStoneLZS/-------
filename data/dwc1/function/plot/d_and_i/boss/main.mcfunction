@@ -24,7 +24,9 @@ execute if score #aim dw_C1.boss matches 60 run function dwc1:plot/d_and_i/boss/
 execute if score #aim dw_C1.boss matches 0..59 unless entity @a[tag=aim1,gamemode=!spectator,tag=!death,distance=..100] run function dwc1:plot/d_and_i/boss/aim_next
 execute if score #aim dw_C1.boss matches 60 run function animated_java:ghost/animations/skill2/play
 execute if score #aim dw_C1.boss matches 60 if score #broken dw_C1.boss matches 0 run tellraw @a [{"text": "提示 : "},{"text": "快躲到柱子后面！","color": "red"}]
-execute if score #aim dw_C1.boss matches 60 if score #broken dw_C1.boss matches 1.. run tellraw @a [{"text": "提示 : "},{"text": "碎掉的柱子挡不住激光，换一根躲！","color": "red"}]
+execute if score #aim dw_C1.boss matches 60 if score #broken dw_C1.boss matches 1 run tellraw @a [{"text": "提示 : "},{"text": "碎掉的柱子挡不住激光，换一根躲！","color": "red"}]
+#第三阶段只剩一根柱子，常在20格外，提前5秒提示才跑得到
+execute if score #aim dw_C1.boss matches 100 if score #broken dw_C1.boss matches 2.. run tellraw @a [{"text": "提示 : "},{"text": "碎掉的柱子挡不住激光，换一根躲！","color": "red"}]
 execute if score #aim dw_C1.boss matches 40 run playsound dw:laser_c player @a ^ ^ ^ 3 2 1
 execute if score #aim dw_C1.boss matches 1..40 positioned ~ ~1.5 ~ as @a[tag=aim2,gamemode=!spectator,tag=!death,distance=..100] facing entity @s eyes run function dwc1:plot/d_and_i/boss/side_line
 scoreboard players set #step dw_C1.boss 0
