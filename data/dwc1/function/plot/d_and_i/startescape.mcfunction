@@ -1,5 +1,6 @@
 #By ChiZeSQR
 scoreboard players set gameplay dw_Ba.stage 7
+function dwc1:plot/d_and_i/team
 execute in dwc1:desert run tp @a -2.5 0.00 -174.5 0 0
 execute in dwc1:desert run function darkworld:monsters/ghost_dst/summon_inmap
 function darkworld:function/music/escape/start

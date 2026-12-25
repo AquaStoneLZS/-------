@@ -2,7 +2,7 @@
 #读档：由“继续游戏”执行，saveread为亮着的格数，即要回到的阶段
 function dwc1:plot/d_and_i/startgame
 tag @a remove death
-scoreboard players set gameplay dw_Ba.life 3
+function darkworld:gameplay/death/full
 scoreboard players set @a dw_Ba.alive_state 2
 #成绩
 scoreboard players operation gameplay dw_Ba.gtt = time dw_Ba.save

@@ -274,6 +274,9 @@ execute in dwc1:desert run summon marker 43.5 0.0 -81.5 {Tags:["goal_spot"]}
 execute in dwc1:desert run summon marker -13.5 0.0 -76.5 {Tags:["goal_spot"]}
 execute in dwc1:desert run summon marker 5.5 0.0 -78.5 {Tags:["goal_spot"]}
 execute in dwc1:desert run summon marker 25.5 0.0 -79.5 {Tags:["goal_spot"]}
+#补刷用的位点
+execute in dwc1:desert run kill @e[type=marker,tag=soul_shard_marker_01_1_extra,distance=0..]
+function darkworld:debug/place_desert_extra
 #报数，正常为189
 execute in dwc1:desert store result score #marks dw_Ba.reset if entity @e[type=marker,tag=soul_shard_marker_01_1,distance=0..]
 tellraw @a [{"text":"沙漠点位已重放，碎片点 ","color":"green"},{"score":{"name":"#marks","objective":"dw_Ba.reset"}},{"text":" 个"}]

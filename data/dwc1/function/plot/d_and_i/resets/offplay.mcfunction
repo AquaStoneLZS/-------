@@ -1,7 +1,7 @@
 #By ChiZeSQR
 scoreboard players reset gameplay dw_C1.d_and_i
 tag @a remove d_and_i
-scoreboard players reset gameplay dw_Ba.life
+function darkworld:gameplay/death/full
 function darkworld:gameplay/gametimetick/reset
 scoreboard players set @s dw_Ba.mp_code 0
 item replace entity @e[tag=d_n_i] armor.head with minecraft:stick[item_model="dw:portal_locked"]
@@ -23,6 +23,8 @@ kill @e[tag=soul_shard]
 kill @e[tag=prot,type=item]
 kill @e[tag=yball,type=item]
 kill @e[tag=bonus_shard]
+kill @e[tag=goal]
+#旧版本留下的只有编号标签
 kill @e[tag=goal1]
 kill @e[tag=goal2]
 kill @e[tag=goal3]

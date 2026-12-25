@@ -221,6 +221,9 @@ execute in darkworld:ice_hole run summon marker 47.5 14.0 -90.5 {Tags:["goal_spo
 execute in darkworld:ice_hole run summon marker -41.5 14.0 -83.5 {Tags:["goal_spot"]}
 execute in darkworld:ice_hole run summon marker -2.5 14.0 -79.5 {Tags:["goal_spot"]}
 execute in darkworld:ice_hole run summon marker 26.5 14.0 -77.5 {Tags:["goal_spot"]}
+#补刷用的位点
+execute in darkworld:ice_hole run kill @e[type=marker,tag=soul_shard_marker_01_2_extra,distance=0..]
+function darkworld:debug/place_ice_hole_extra
 #报数，正常为160
 execute in darkworld:ice_hole store result score #marks dw_Ba.reset if entity @e[type=marker,tag=soul_shard_marker_01_2,distance=0..]
 tellraw @a [{"text":"冰窟点位已重放，碎片点 ","color":"green"},{"score":{"name":"#marks","objective":"dw_Ba.reset"}},{"text":" 个"}]

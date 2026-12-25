@@ -1,6 +1,18 @@
 #By ChiZeSQR
 #还原@s自己。在线玩家由darkworld:reset执行，当时离线的由darkworld:tick在进服后补做
 scoreboard players operation @s dw_Ba.reset = #id dw_Ba.reset
+#命用完在旁观的人先恢复，带debug的也要
+execute if entity @s[tag=out] run function darkworld:gameplay/death/restore
+tag @s remove watched
+tag @s remove prey
+tag @s remove seen
+tag @s remove aim1
+tag @s remove aim2
+tag @s remove throw_at
+tag @s remove beam
+tag @s remove joining
+tag @s remove lucky
+tag @s remove fewest
 tag @s remove playing
 tag @s remove tutoral_playing
 tag @s remove intro

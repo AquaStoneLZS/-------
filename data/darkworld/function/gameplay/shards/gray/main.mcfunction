@@ -6,4 +6,4 @@ execute as @a[gamemode=!spectator] at @s if score @s dw_Ba.gray_effect matches 1
 execute as @a[gamemode=!spectator] at @s if score @s dw_Ba.gray_effect matches 1.. run function darkworld:gameplay/shards/gray/run
 execute as @a[gamemode=!spectator] at @s if score @s dw_Ba.gray_effect matches 0 run tag @s remove invisible
 execute as @a[gamemode=!spectator] at @s if score @s dw_Ba.gray_effect matches 1 run effect clear @s invisibility
-execute as @e[tag=gray] at @s if entity @a[distance=...6] run function darkworld:gameplay/shards/gray/pick
+execute as @e[tag=gray] at @s if entity @a[gamemode=!spectator,distance=...6] run function darkworld:gameplay/shards/gray/pick

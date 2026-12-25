@@ -3,12 +3,12 @@ scoreboard players set $3 dw_Ba.gtt 3
 scoreboard players set $30 dw_Ba.gtt 30
 scoreboard players set $-1 dw_Ba.gtt -1
 function darkworld:gameplay/gametimetick/main
-execute as @a at @s run function darkworld:gameplay/tick_line_3
+execute as @a[gamemode=!spectator] at @s run function darkworld:gameplay/tick_line_3
 function darkworld:gameplay/shards/bonus_shard/main
 function darkworld:gameplay/shards/stunned_ball/main
 function darkworld:gameplay/shards/prot/main
 function darkworld:gameplay/shards/gray/main
-execute as @a at @s run function darkworld:gameplay/death/main
+function darkworld:gameplay/death/tick
 function darkworld:gameplay/secret/main
 execute as @a at @s run function darkworld:gameplay/power/tick
 function darkworld:gameplay/doors/00_heavy_door/data

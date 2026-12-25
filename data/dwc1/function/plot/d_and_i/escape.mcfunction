@@ -1,6 +1,7 @@
 #By ChiZeSQR
 #By ChiZeSQ1R
 playsound dw:escape player @a ~ ~ ~
+function darkworld:gameplay/death/full
 tp @a 91.5 0.00 74.5 0 0
 title @a times 0 20 20
 title @a title {"translate":"dw.screen.escape","font":"dw:screen","shadow_color":0}

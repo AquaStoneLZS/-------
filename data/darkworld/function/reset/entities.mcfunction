@@ -11,6 +11,8 @@ kill @e[type=item]
 #鬼和它们的目标点
 kill @e[team=monster]
 kill @e[tag=ghost]
+kill @e[tag=goal]
+#旧版本留下的只有编号标签
 kill @e[tag=goal1]
 kill @e[tag=goal2]
 kill @e[tag=goal3]

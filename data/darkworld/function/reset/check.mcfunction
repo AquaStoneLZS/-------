@@ -28,6 +28,15 @@ execute unless score #marks dw_Ba.reset matches 150.. run function darkworld:res
 scoreboard players set #marks dw_Ba.reset 0
 execute in darkworld:ice_hole as @e[type=marker,tag=soul_shard_marker_01_2,distance=0..] at @s if block ~ ~-161 ~ #darkworld:air run scoreboard players add #marks dw_Ba.reset 1
 execute unless score #marks dw_Ba.reset matches 150.. run function darkworld:reset/fail {what:"冰窟：能用的碎片点少于150个，请执行 /function darkworld:debug/place_ice_hole"}
+#人多时每张图最多刷300个，一个位点只刷一次，原位点加补刷位点不能少于300
+execute in dwc1:desert store result score #marks dw_Ba.reset if entity @e[type=marker,tag=soul_shard_marker_01_1,distance=0..]
+execute in dwc1:desert store result score #extra dw_Ba.reset if entity @e[type=marker,tag=soul_shard_marker_01_1_extra,distance=0..]
+scoreboard players operation #marks dw_Ba.reset += #extra dw_Ba.reset
+execute unless score #marks dw_Ba.reset matches 300.. run function darkworld:reset/fail {what:"沙漠：补刷水晶的位点不够，请执行 /function darkworld:debug/place_shard_extra"}
+execute in darkworld:ice_hole store result score #marks dw_Ba.reset if entity @e[type=marker,tag=soul_shard_marker_01_2,distance=0..]
+execute in darkworld:ice_hole store result score #extra dw_Ba.reset if entity @e[type=marker,tag=soul_shard_marker_01_2_extra,distance=0..]
+scoreboard players operation #marks dw_Ba.reset += #extra dw_Ba.reset
+execute unless score #marks dw_Ba.reset matches 300.. run function darkworld:reset/fail {what:"冰窟：补刷水晶的位点不够，请执行 /function darkworld:debug/place_shard_extra"}
 execute in darkworld:ice_hole unless block -121 28 -100 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
 execute in darkworld:ice_hole unless block -114 28 -83 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
 execute in darkworld:ice_hole unless block -130 28 -77 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
@@ -37,3 +46,4 @@ execute in darkworld:ice_hole if block -167 9 -87 birch_fence run function darkw
 execute if entity @e[tag=soul_shard] run function darkworld:reset/fail {what:"还有没清掉的碎片"}
 execute if entity @e[tag=ghost] run function darkworld:reset/fail {what:"还有没清掉的鬼"}
 execute if entity @e[tag=boss_ghost] run function darkworld:reset/fail {what:"还有没清掉的Boss"}
+execute if entity @a[tag=out] run function darkworld:reset/fail {what:"还有玩家停在旁观状态"}

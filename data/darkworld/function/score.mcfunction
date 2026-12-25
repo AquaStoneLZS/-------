@@ -28,6 +28,14 @@ scoreboard objectives add dw_Ba.ringpieceget dummy
 #stage: 1:URD 2:Zone1 3:过场 4:Zone2
 scoreboard objectives add dw_Ba.death dummy
 scoreboard objectives add dw_Ba.life dummy
+#life为倒地倒计时，lives为每人剩余的命，run、pid、watch见death/full、refill、watch
+scoreboard objectives add dw_Ba.lives dummy
+scoreboard objectives add dw_Ba.run dummy
+scoreboard objectives add dw_Ba.pid dummy
+scoreboard objectives add dw_Ba.watch dummy
+#set为随人数变的数值，见各关的settings，chase见monsters/tick
+scoreboard objectives add dw_Ba.set dummy
+scoreboard objectives add dw_Ba.chase dummy
 scoreboard objectives add dw_Ba.stage dummy
 scoreboard objectives add dw_Ba.alive_state dummy
 scoreboard objectives add dw_Ba.deathcount dummy

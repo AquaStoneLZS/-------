@@ -14,6 +14,12 @@ scoreboard players reset * dw_Ba.rc
 scoreboard players reset * dw_Ba.ringpieceget
 scoreboard players reset * dw_Ba.death
 scoreboard players reset * dw_Ba.life
+scoreboard players reset * dw_Ba.lives
+scoreboard players reset * dw_Ba.run
+scoreboard players reset * dw_Ba.pid
+scoreboard players reset * dw_Ba.watch
+scoreboard players reset * dw_Ba.set
+scoreboard players reset * dw_Ba.chase
 scoreboard players reset * dw_Ba.stage
 scoreboard players reset * dw_Ba.alive_state
 scoreboard players reset * dw_Ba.deathcount
@@ -76,3 +82,7 @@ scoreboard players set gameplay dw_Ba.diffculty 2
 #夜视 0:关 1:开
 scoreboard players set night dw_Ba.ringpieceget 0
 function darkworld:gameplay/gametimetick/reset
+#补刷水晶用的生成点，见soul_shard/start
+data remove storage dw:shard now
+#死因
+data remove storage dw:death msg
