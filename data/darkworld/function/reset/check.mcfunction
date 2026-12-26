@@ -40,7 +40,13 @@ execute unless score #marks dw_Ba.reset matches 300.. run function darkworld:res
 execute in darkworld:ice_hole unless block -121 28 -100 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
 execute in darkworld:ice_hole unless block -114 28 -83 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
 execute in darkworld:ice_hole unless block -130 28 -77 iron_block run function darkworld:reset/fail {what:"冰窟：柱子没有修好"}
+execute if entity @e[tag=column,tag=opened] run function darkworld:reset/fail {what:"冰窟：柱子还是已碎状态"}
 execute if entity @e[tag=column,tag=broken] run function darkworld:reset/fail {what:"冰窟：柱子还是已碎状态"}
+execute in darkworld:ice_hole unless block -132 9 -78 blue_ice run function darkworld:reset/fail {what:"冰窟：柱子的冰壳没有修好"}
+execute in darkworld:ice_hole unless block -118 9 -83 blue_ice run function darkworld:reset/fail {what:"冰窟：柱子的冰壳没有修好"}
+execute in darkworld:ice_hole unless block -123 9 -99 blue_ice run function darkworld:reset/fail {what:"冰窟：柱子的冰壳没有修好"}
+execute if entity @e[tag=boss_prop] run function darkworld:reset/fail {what:"冰窟：Boss战的铁链或冰锥没有清掉"}
+execute if entity @e[tag=boss_lock] run function darkworld:reset/fail {what:"冰窟：Boss战的铁锁没有清掉"}
 execute in darkworld:ice_hole unless block -121 30 -90 blue_ice run function darkworld:reset/fail {what:"冰窟：Boss头顶的蓝冰没有放回"}
 execute in darkworld:ice_hole if block -167 9 -87 birch_fence run function darkworld:reset/fail {what:"冰窟：栅栏没有清掉"}
 execute if entity @e[tag=soul_shard] run function darkworld:reset/fail {what:"还有没清掉的碎片"}

@@ -2,8 +2,9 @@
 scoreboard players remove @s aj.tween_duration 1
 execute if score @s aj.tween_duration matches 1.. run return 1
 execute if score @s aj.tween_duration matches 0 on passengers run data modify entity @s interpolation_duration set value 1
-data remove storage aj:temp args
-execute store result storage aj:temp args.frame int 1 run scoreboard players get @s aj.skill2.frame
-function animated_java:ghost/animations/skill2/zzz/apply_frame with storage aj:temp args
-execute if score @s aj.skill2.frame matches 100 run return run function animated_java:ghost/animations/skill2/stop
-scoreboard players add @s aj.skill2.frame 1
+execute if score @s aj.tween_duration matches ..0 if entity @s[tag=aj.pause_after_tween] run return run function animated_java:ghost/animations/skill2/zzz/pause_after_tween
+data remove storage animated_java:temp args
+execute store result storage animated_java:temp args.frame int 1 run scoreboard players get @s animated_java.ghost.skill2.frame
+function animated_java:ghost/animations/skill2/zzz/apply_frame with storage animated_java:temp args
+execute if score @s animated_java.ghost.skill2.frame matches 100 run return run function animated_java:ghost/animations/skill2/zzz/loop_mode_stop
+scoreboard players add @s animated_java.ghost.skill2.frame 1

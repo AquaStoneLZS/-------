@@ -21,9 +21,12 @@ execute if score gameplay dw_C1.d_and_i matches 760..819 run title @a actionbar 
 execute if score gameplay dw_C1.d_and_i matches 820 if entity @a[gamemode=!spectator,x=-2.0,y=14.0,z=-71.0,dx=5.0,dy=5.0,dz=5.0] run scoreboard players add gameplay dw_C1.d_and_i 1
 execute if score gameplay dw_C1.d_and_i matches 821 as @a at @s run function dwc1:plot/d_and_i/down
 execute if score gameplay dw_C1.d_and_i matches 854 run function dwc1:plot/d_and_i/go_boss
-execute if score gameplay dw_C1.d_and_i matches 855 if entity @a[gamemode=!spectator,x=-150,dx=-20] run scoreboard players add gameplay dw_C1.d_and_i 1
+#走进Boss场地：先放好铁链和冰锥，离中央17格时开战，Boss正好在面前
+execute if score gameplay dw_C1.d_and_i matches 855 if loaded -134 28 -104 if loaded -111 28 -73 unless entity @e[tag=boss_prop,distance=0..] run function dwc1:plot/d_and_i/boss/props
+execute if score gameplay dw_C1.d_and_i matches 855 if entity @a[gamemode=!spectator,x=-170,dx=66] run scoreboard players add gameplay dw_C1.d_and_i 1
 execute if score gameplay dw_C1.d_and_i matches 856 run function dwc1:plot/d_and_i/bossstart
-execute if score gameplay dw_C1.d_and_i matches 900 unless entity @e[tag=!broken,tag=column] run scoreboard players add gameplay dw_C1.d_and_i 1
+#三把锁都砸开了
+execute if score gameplay dw_C1.d_and_i matches 900 if score #phase dw_C1.boss matches 4.. run scoreboard players add gameplay dw_C1.d_and_i 1
 execute if score gameplay dw_C1.d_and_i matches 901 run function dwc1:plot/d_and_i/bossdie
 execute if score gameplay dw_C1.d_and_i matches 910 if entity @a[gamemode=!spectator,x=-170,z=-98,dx=-15,dz=-5] run scoreboard players add gameplay dw_C1.d_and_i 1
 execute if score gameplay dw_C1.d_and_i matches 911 as @a at @s run function dwc1:plot/d_and_i/down

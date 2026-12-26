@@ -22,8 +22,16 @@ kill @e[tag=iceball]
 kill @e[tag=iceblock]
 kill @e[tag=ice_spike]
 kill @e[tag=ice_spike_ring]
+#Boss战的铁链、冰锥、铁锁、碎冰残骸、落点圈
+kill @e[tag=boss_prop]
+kill @e[tag=boss_lock]
+kill @e[tag=boss_lock_hit]
+kill @e[tag=boss_rubble]
+kill @e[tag=boss_timed]
 kill @e[tag=presummon]
 kill @e[type=falling_block]
 #Boss、开场文字
 function animated_java:ghost/remove/all
+#旧版模型留下的
+kill @e[tag=aj.ghost.entity]
 function textanimation:killall

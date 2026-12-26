@@ -5,3 +5,4 @@ $execute store result entity @e[tag=presummon,sort=nearest,limit=1] Motion[0] do
 $data modify entity @e[tag=presummon,sort=nearest,limit=1] Motion[1] set value $(up)
 $execute store result entity @e[tag=presummon,sort=nearest,limit=1] Motion[2] double $(speed) run scoreboard players get #z dw_C1.boss
 tag @e[tag=presummon,sort=nearest,limit=1] remove presummon
+function dwc1:plot/d_and_i/boss/throw_ring

@@ -10,6 +10,8 @@ scoreboard players set #bad dw_Ba.reset 0
 scoreboard players add #id dw_Ba.reset 1
 schedule clear darkworld:tutorial/start
 bossbar remove dwc1:boss
+bossbar remove dwc1:boss_goal
+schedule clear dwc1:plot/d_and_i/boss/pillar/chunk_fall
 scoreboard objectives setdisplay sidebar
 function darkworld:reset/scores
 function darkworld:reset/entities

@@ -53,5 +53,6 @@ execute in darkworld:ice_hole run function darkworld:gameplay/shards/stunned_bal
 execute in darkworld:ice_hole run fill -167 7 -84 -167 14 -90 air replace birch_fence
 execute in darkworld:ice_hole run fill -121 29 -90 -121 31 -90 minecraft:blue_ice
 execute in darkworld:ice_hole run fill -121 8 -90 -121 11 -90 air
-function animated_java:ghost/remove/all
-function dwc1:plot/d_and_i/boss/reset/clear
+#Boss场地。seen清掉后，下次开战会再放一次示范
+function dwc1:plot/d_and_i/boss/reset/offplay
+scoreboard players set #seen dw_C1.boss 0

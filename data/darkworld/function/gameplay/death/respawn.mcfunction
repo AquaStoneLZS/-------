@@ -15,8 +15,8 @@ execute if score gameplay dw_Ba.stage matches 4 run function dwc1:plot/d_and_i/r
 execute if score gameplay dw_Ba.stage matches 3 if score gameplay dw_C1.d_and_i matches ..673 in dwc1:desert run tp @s -3.5 0.0 -73.5 180.0 0.0
 execute if score gameplay dw_Ba.stage matches 5 if score gameplay dw_C1.d_and_i matches ..853 in darkworld:ice_hole run tp @s 0.50 14.00 -71.5 180 0
 execute if score gameplay dw_Ba.stage matches 6 run function dwc1:plot/d_and_i/respawns/boss
-#单人死亡时Boss已被清掉，复活后重新开战。进度过了900说明死的那一刻Boss也倒下了，不用再打
-execute if score gameplay dw_Ba.stage matches 6 if score PlayerCount dw_Ba.ringpieceget matches 1 if score gameplay dw_C1.d_and_i matches ..900 run function dwc1:plot/d_and_i/bossstart
+#单人死亡时Boss已被清掉，复活后从当前阶段接着打。进度过了900说明死的那一刻Boss也倒下了，不用再打
+execute if score gameplay dw_Ba.stage matches 6 if score PlayerCount dw_Ba.ringpieceget matches 1 if score gameplay dw_C1.d_and_i matches ..900 run function dwc1:plot/d_and_i/boss/resume
 execute if score gameplay dw_Ba.stage matches 7 run function dwc1:plot/d_and_i/respawns/escape
 tag @s remove death
 
