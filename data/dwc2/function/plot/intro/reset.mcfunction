@@ -8,7 +8,9 @@ tp @a 0 289 0
 tag @a remove skip
 item replace entity @e[tag=bbr_al] armor.head with minecraft:iron_ingot[minecraft:item_model="dw:ring_o_3"]
 scoreboard players reset gameplay dw_Ba.powerup_state
-scoreboard players set @s dw_Ba.power1_lvl 2
-scoreboard players operation @s dw_Ba.power_points = 当前总点数 dw_Ba.power_points
-scoreboard players reset @a dw_Ba.power_state
-scoreboard players reset @a dw_Ba.power1_cd
+#所有人的技能从头来，*包括现在不在线的。点数在up2里会按power_state重新发，这里不能用*，会清掉“当前总点数”
+scoreboard players reset * dw_Ba.power1_lvl
+scoreboard players reset * dw_Ba.power_state
+scoreboard players reset * dw_Ba.power1_cd
+scoreboard players set @a dw_Ba.power1_lvl 2
+scoreboard players operation @a dw_Ba.power_points = 当前总点数 dw_Ba.power_points

@@ -8,6 +8,8 @@ execute in darkworld:ice_hole run forceload remove -176 -128 -81 -49
 #临时范围里有几个区块本来就要一直加载，加回去
 execute in minecraft:overworld run forceload add 16 0
 execute in dwc1:desert run forceload add 80 64
+execute in dwc1:desert run forceload add 0 0
+execute in darkworld:new_player run forceload add -64 -144 31 -129
 execute in darkworld:ice_hole run forceload add -121 -90
 execute in darkworld:ice_hole run forceload add -176 -96
 execute in darkworld:ice_hole run forceload add -176 -64

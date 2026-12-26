@@ -20,6 +20,7 @@ tag @s remove intro2
 tag @s remove d_and_i
 tag @s remove death
 tag @s remove skip
+tag @s remove menu_sub
 tag @s remove invisible
 tag @s remove portection
 tag @s remove in_replay

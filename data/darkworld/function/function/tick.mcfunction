@@ -2,6 +2,7 @@
 #丢出去的选项物品，要在playing_state/all清掉它之前处理
 execute as @e[type=item] if items entity @s contents *[custom_data~{Menu:1b}] run function darkworld:function/menu/drop
 execute as @a at @s run function darkworld:function/tick_line_2
+function darkworld:function/menu/holder
 execute as @a[tag=!debug,tag=playing,tag=!out] at @s run function darkworld:function/playing_state/tick
 execute as @a[tag=!debug,tag=!playing,tag=!out] at @s run function darkworld:function/playing_state/lobby
 execute as @a[tag=!debug] at @s run function darkworld:function/playing_state/all

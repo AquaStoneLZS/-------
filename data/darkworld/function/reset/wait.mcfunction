@@ -3,7 +3,8 @@
 #没加载完时不能动场景，否则选不到旧的门和怪物，会重复生成
 scoreboard players add #time dw_Ba.reset 1
 scoreboard players set #loaded dw_Ba.reset 0
-execute store success score #loaded dw_Ba.reset run function darkworld:reset/loaded
+#至少等21刻。清掉的鬼要播完20刻死亡动画才消失，太早收尾会卸载区块，半死的鬼就留在存档里
+execute if score #time dw_Ba.reset matches 21.. store success score #loaded dw_Ba.reset run function darkworld:reset/loaded
 execute if score #loaded dw_Ba.reset matches 1 run function darkworld:reset/world
 execute if score #loaded dw_Ba.reset matches 1 run function darkworld:reset/check
 execute if score #loaded dw_Ba.reset matches 1 run return run function darkworld:reset/finish
